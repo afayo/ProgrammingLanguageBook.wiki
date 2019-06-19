@@ -1,5 +1,5 @@
 Welcome to the ProgrammingLanguageBook wiki!
-# C
+# [C](https://github.com/afayo/ProgrammingLanguageBook/wiki/C)
 
 # C++
 
