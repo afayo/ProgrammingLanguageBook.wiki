@@ -17,10 +17,10 @@ __attribute__ destructor
 
 format的语法格式为：   
 `format (archetype, string-index, first-to-check)`
-其中参数的意义：
-archetype：需要进行输入参数检查的函数，常用的有printf、scanf
-string-index：格式化字符串在函数参数中是第几个；
-first-to-check：需要检查的参数，即'...'变参中，第一个参数在函数参数列表中是第几个；
+其中参数的意义：  
+archetype：需要进行输入参数检查的函数，常用的有printf、scanf；    
+string-index：格式化字符串在函数参数中是第几个；  
+first-to-check：需要检查的参数，即'...'变参中，第一个参数在函数参数列表中是第几个；  
 
 ```  
 #if __GNUC__ >= 3  
