@@ -1,6 +1,6 @@
 # 关键字的使用
 ## `__attribute__ `
-可以利用`__attribute__`对函数或者变量声明一些特殊属性，常用的属性：
+可以利用`__attribute__`对函数声明一些特殊属性，常用的属性：
 ```
 __attribute__ format
 __attribute__ noreturn
